@@ -1,13 +1,11 @@
-import 'package:flutter/material.dart';
 import 'package:cached_network_image/cached_network_image.dart';
+import 'package:dynamic_color/dynamic_color.dart';
+import 'package:flutter/material.dart';
 import 'config.dart';
 import 'data/app_database.dart';
 import 'data/discovery.dart';
 
-const _bg = Color(0xFF0B0B12);
-const _panel = Color(0xFF171722);
-const _pink = Color(0xFFFF4FA3);
-const _orange = Color(0xFFFF9B45);
+const _seedColor = Color(0xFFFF4FA3);
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -17,27 +15,86 @@ Future<void> main() async {
 
 class GtaExplorerApp extends StatelessWidget {
   const GtaExplorerApp({super.key});
-  @override
-  Widget build(BuildContext context) => MaterialApp(
-    debugShowCheckedModeBanner: false,
-    title: 'GTA VI Explorer',
-    theme: ThemeData.dark().copyWith(
-      scaffoldBackgroundColor: _bg,
-      colorScheme: const ColorScheme.dark(primary: _pink, secondary: _orange, surface: _panel),
-      appBarTheme: const AppBarTheme(backgroundColor: _bg, elevation: 0),
+
+  ThemeData _buildTheme(ColorScheme scheme) {
+    return ThemeData(
+      useMaterial3: true,
+      fontFamily: 'Outfit',
+      colorScheme: scheme,
+      scaffoldBackgroundColor: scheme.surface,
+      appBarTheme: AppBarTheme(
+        backgroundColor: scheme.surface,
+        elevation: 0,
+      ),
       navigationBarTheme: NavigationBarThemeData(
-        backgroundColor: _panel,
-        indicatorColor: _pink.withValues(alpha: .18),
-        labelTextStyle: WidgetStateProperty.all(const TextStyle(fontSize: 11, fontWeight: FontWeight.w600)),
+        backgroundColor: scheme.surfaceContainerLow,
+        indicatorColor: scheme.primaryContainer,
+        indicatorShape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(20)),
+        labelTextStyle: WidgetStateProperty.all(
+          const TextStyle(fontSize: 11, fontWeight: FontWeight.w600),
+        ),
+      ),
+      cardTheme: CardThemeData(
+        color: scheme.surfaceContainer,
+        elevation: 0,
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(24)),
+      ),
+      dialogTheme: DialogThemeData(
+        backgroundColor: scheme.surfaceContainerHigh,
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(28)),
+      ),
+      bottomSheetTheme: BottomSheetThemeData(
+        backgroundColor: scheme.surfaceContainerHigh,
+        shape: const RoundedRectangleBorder(
+          borderRadius: BorderRadius.vertical(top: Radius.circular(28)),
+        ),
+      ),
+      chipTheme: ChipThemeData(
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(20)),
+      ),
+      floatingActionButtonTheme: FloatingActionButtonThemeData(
+        backgroundColor: scheme.primaryContainer,
+        foregroundColor: scheme.onPrimaryContainer,
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(20)),
+      ),
+      filledButtonTheme: FilledButtonThemeData(
+        style: FilledButton.styleFrom(
+          shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(20)),
+        ),
+      ),
+      outlinedButtonTheme: OutlinedButtonThemeData(
+        style: OutlinedButton.styleFrom(
+          shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(20)),
+        ),
       ),
       inputDecorationTheme: InputDecorationTheme(
         filled: true,
-        fillColor: _panel,
-        border: OutlineInputBorder(borderRadius: BorderRadius.circular(14), borderSide: BorderSide.none),
+        fillColor: scheme.surfaceContainerHigh,
+        border: OutlineInputBorder(
+          borderRadius: BorderRadius.circular(20),
+          borderSide: BorderSide.none,
+        ),
       ),
-    ),
-    home: const HomeShell(),
-  );
+    );
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return DynamicColorBuilder(
+      builder: (ColorScheme? lightDynamic, ColorScheme? darkDynamic) {
+        final lightScheme = (lightDynamic ?? ColorScheme.fromSeed(seedColor: _seedColor, brightness: Brightness.light)).harmonized();
+        final darkScheme = (darkDynamic ?? ColorScheme.fromSeed(seedColor: _seedColor, brightness: Brightness.dark)).harmonized();
+        return MaterialApp(
+          debugShowCheckedModeBanner: false,
+          title: 'GTA VI Explorer',
+          themeMode: ThemeMode.system,
+          theme: _buildTheme(lightScheme),
+          darkTheme: _buildTheme(darkScheme),
+          home: const HomeShell(),
+        );
+      },
+    );
+  }
 }
 
 class HomeShell extends StatefulWidget {
@@ -121,88 +178,100 @@ class _OfficialLeonidaMapScreenState extends State<OfficialLeonidaMapScreen> {
   void _resetView() => _controller.value = Matrix4.identity();
 
   @override
-  Widget build(BuildContext context) => Stack(
-    children: [
-      Positioned.fill(
-        child: Container(
-          color: _panel,
-          child: InteractiveViewer(
-            transformationController: _controller,
-            minScale: .5,
-            maxScale: 7,
-            panEnabled: true,
-            scaleEnabled: true,
-            constrained: false,
-            child: CachedNetworkImage(
-              key: ValueKey(_retrySeed),
-              imageUrl: AppConfig.officialMapImageUrl,
-              width: 1500,
-              fit: BoxFit.contain,
-              progressIndicatorBuilder: (_, __, progress) => SizedBox(
-                width: 360,
-                height: 240,
-                child: Center(child: CircularProgressIndicator(value: progress.progress)),
-              ),
-              errorWidget: (_, __, ___) => SizedBox(
-                width: 340,
-                height: 280,
-                child: Center(
-                  child: Padding(
-                    padding: const EdgeInsets.all(24),
-                    child: Column(
-                      mainAxisSize: MainAxisSize.min,
-                      children: [
-                        const Icon(Icons.map_outlined, size: 46, color: _orange),
-                        const SizedBox(height: 12),
-                        const Text(
-                          'O mapa precisa ser carregado uma primeira vez com internet. Depois de armazenado em cache, pode voltar a abrir offline.',
-                          textAlign: TextAlign.center,
+  Widget build(BuildContext context) {
+    final cs = Theme.of(context).colorScheme;
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(12, 0, 12, 12),
+      child: ClipRRect(
+        borderRadius: BorderRadius.circular(28),
+        child: Stack(
+          children: [
+            Positioned.fill(
+              child: Container(
+                color: cs.surfaceContainer,
+                child: InteractiveViewer(
+                  transformationController: _controller,
+                  minScale: .5,
+                  maxScale: 7,
+                  panEnabled: true,
+                  scaleEnabled: true,
+                  constrained: false,
+                  child: CachedNetworkImage(
+                    key: ValueKey(_retrySeed),
+                    imageUrl: AppConfig.officialMapImageUrl,
+                    width: 1500,
+                    fit: BoxFit.contain,
+                    progressIndicatorBuilder: (_, __, progress) => SizedBox(
+                      width: 360,
+                      height: 240,
+                      child: Center(child: CircularProgressIndicator(value: progress.progress)),
+                    ),
+                    errorWidget: (_, __, ___) => SizedBox(
+                      width: 340,
+                      height: 280,
+                      child: Center(
+                        child: Padding(
+                          padding: const EdgeInsets.all(24),
+                          child: Column(
+                            mainAxisSize: MainAxisSize.min,
+                            children: [
+                              Icon(Icons.map_outlined, size: 46, color: cs.tertiary),
+                              const SizedBox(height: 12),
+                              const Text(
+                                'O mapa precisa ser carregado uma primeira vez com internet. Depois de armazenado em cache, pode voltar a abrir offline.',
+                                textAlign: TextAlign.center,
+                              ),
+                              const SizedBox(height: 14),
+                              FilledButton.icon(
+                                onPressed: () async {
+                                  await CachedNetworkImage.evictFromCache(AppConfig.officialMapImageUrl);
+                                  if (mounted) setState(() => _retrySeed++);
+                                },
+                                icon: const Icon(Icons.refresh),
+                                label: const Text('Tentar novamente'),
+                              ),
+                            ],
+                          ),
                         ),
-                        const SizedBox(height: 14),
-                        FilledButton.icon(
-                          onPressed: () async {
-                            await CachedNetworkImage.evictFromCache(AppConfig.officialMapImageUrl);
-                            if (mounted) setState(() => _retrySeed++);
-                          },
-                          icon: const Icon(Icons.refresh),
-                          label: const Text('Tentar novamente'),
-                        ),
-                      ],
+                      ),
                     ),
                   ),
                 ),
               ),
             ),
-          ),
-        ),
-      ),
-      Positioned(
-        left: 12,
-        top: 12,
-        child: Container(
-          padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 8),
-          decoration: BoxDecoration(color: _bg.withValues(alpha: .92), borderRadius: BorderRadius.circular(18)),
-          child: const Text(
-            'MAPA OFICIAL DE LEONIDA • PINÇA PARA ZOOM',
-            style: TextStyle(color: _pink, fontSize: 9, fontWeight: FontWeight.bold, letterSpacing: .8),
-          ),
-        ),
-      ),
-      Positioned(
-        right: 12,
-        bottom: 16,
-        child: Column(
-          children: [
-            _MapControlButton(icon: Icons.add, tooltip: 'Aproximar', onPressed: () => _zoomBy(1.35)),
-            const SizedBox(height: 8),
-            _MapControlButton(icon: Icons.remove, tooltip: 'Afastar', onPressed: () => _zoomBy(0.75)),
-            const SizedBox(height: 8),
-            _MapControlButton(icon: Icons.center_focus_strong, tooltip: 'Centralizar', onPressed: _resetView),
+            Positioned(
+              left: 12,
+              top: 12,
+              child: Container(
+                padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
+                decoration: BoxDecoration(
+                  color: cs.surfaceContainerHigh.withValues(alpha: .92),
+                  borderRadius: BorderRadius.circular(20),
+                ),
+                child: Text(
+                  'MAPA OFICIAL DE LEONIDA • PINÇA PARA ZOOM',
+                  style: TextStyle(color: cs.primary, fontSize: 10, fontWeight: FontWeight.bold, letterSpacing: .8),
+                ),
+              ),
+            ),
+            Positioned(
+              right: 12,
+              bottom: 16,
+              child: Column(
+                children: [
+                  _MapControlButton(icon: Icons.add, tooltip: 'Aproximar', onPressed: () => _zoomBy(1.35)),
+                  const SizedBox(height: 8),
+                  _MapControlButton(icon: Icons.remove, tooltip: 'Afastar', onPressed: () => _zoomBy(0.75)),
+                  const SizedBox(height: 8),
+                  _MapControlButton(icon: Icons.center_focus_strong, tooltip: 'Centralizar', onPressed: _resetView),
+                ],
+              ),
+            ),
           ],
         ),
       ),
-    ],
-  );
+    );
+  }
 }
 
 class _MapControlButton extends StatelessWidget {
@@ -211,11 +280,14 @@ class _MapControlButton extends StatelessWidget {
   final VoidCallback onPressed;
   const _MapControlButton({required this.icon, required this.tooltip, required this.onPressed});
   @override
-  Widget build(BuildContext context) => Material(
-    color: _bg.withValues(alpha: .92),
-    shape: const CircleBorder(),
-    child: IconButton(tooltip: tooltip, onPressed: onPressed, icon: Icon(icon, color: Colors.white)),
-  );
+  Widget build(BuildContext context) {
+    final cs = Theme.of(context).colorScheme;
+    return Material(
+      color: cs.surfaceContainerHigh.withValues(alpha: .92),
+      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(18)),
+      child: IconButton(tooltip: tooltip, onPressed: onPressed, icon: Icon(icon, color: cs.onSurface)),
+    );
+  }
 }
 
 class DiscoveriesScreen extends StatefulWidget {
@@ -283,7 +355,6 @@ class _DiscoveriesScreenState extends State<DiscoveriesScreen> {
       context: context,
       builder: (dialogContext) => StatefulBuilder(
         builder: (context, refreshDialog) => AlertDialog(
-          backgroundColor: _panel,
           title: Text(existing == null ? 'Nova descoberta' : 'Editar descoberta'),
           content: SingleChildScrollView(
             child: Column(
@@ -483,8 +554,6 @@ class _DiscoveriesScreenState extends State<DiscoveriesScreen> {
         right: 18,
         bottom: 18,
         child: FloatingActionButton(
-          backgroundColor: _pink,
-          foregroundColor: Colors.white,
           onPressed: () => _openDiscoveryForm(),
           child: const Icon(Icons.add),
         ),
@@ -500,22 +569,29 @@ class _CompactFilterDropdown extends StatelessWidget {
   const _CompactFilterDropdown({required this.value, required this.items, required this.onChanged});
 
   @override
-  Widget build(BuildContext context) => Container(
-    padding: const EdgeInsets.symmetric(horizontal: 12),
-    decoration: BoxDecoration(color: _panel, borderRadius: BorderRadius.circular(12)),
-    child: DropdownButtonHideUnderline(
-      child: DropdownButton<String>(
-        isExpanded: true,
-        value: value,
-        dropdownColor: _panel,
-        style: const TextStyle(fontSize: 12, color: Colors.white),
-        items: items.entries.map((e) => DropdownMenuItem(value: e.key, child: Text(e.value, overflow: TextOverflow.ellipsis))).toList(),
-        onChanged: (v) {
-          if (v != null) onChanged(v);
-        },
+  Widget build(BuildContext context) {
+    final cs = Theme.of(context).colorScheme;
+    return Container(
+      padding: const EdgeInsets.symmetric(horizontal: 14),
+      decoration: BoxDecoration(
+        color: cs.surfaceContainerHigh,
+        borderRadius: BorderRadius.circular(18),
       ),
-    ),
-  );
+      child: DropdownButtonHideUnderline(
+        child: DropdownButton<String>(
+          isExpanded: true,
+          value: value,
+          borderRadius: BorderRadius.circular(20),
+          dropdownColor: cs.surfaceContainerHigh,
+          style: TextStyle(fontSize: 12, color: cs.onSurface, fontFamily: 'Outfit'),
+          items: items.entries.map((e) => DropdownMenuItem(value: e.key, child: Text(e.value, overflow: TextOverflow.ellipsis))).toList(),
+          onChanged: (v) {
+            if (v != null) onChanged(v);
+          },
+        ),
+      ),
+    );
+  }
 }
 
 class FavoritesScreen extends StatefulWidget {
@@ -603,9 +679,9 @@ class _ProgressScreenState extends State<ProgressScreen> {
   Future<void> _showHistory() async {
     final rows = await AppDatabase.instance.history();
     if (!mounted) return;
+    final cs = Theme.of(context).colorScheme;
     showModalBottomSheet(
       context: context,
-      backgroundColor: _panel,
       builder: (context) => SafeArea(
         child: Padding(
           padding: const EdgeInsets.all(20),
@@ -616,13 +692,13 @@ class _ProgressScreenState extends State<ProgressScreen> {
               const Text('HISTÓRICO DO CATÁLOGO', style: TextStyle(fontWeight: FontWeight.w900, letterSpacing: 1)),
               const SizedBox(height: 12),
               if (rows.isEmpty)
-                const Text('Nenhum registro de importação.', style: TextStyle(color: Colors.white60))
+                Text('Nenhum registro de importação.', style: TextStyle(color: cs.onSurfaceVariant))
               else
                 Flexible(
                   child: ListView.separated(
                     shrinkWrap: true,
                     itemCount: rows.length,
-                    separatorBuilder: (_, __) => const Divider(color: Colors.white10),
+                    separatorBuilder: (_, __) => Divider(color: cs.outlineVariant),
                     itemBuilder: (_, i) {
                       final r = rows[i];
                       return ListTile(
@@ -630,7 +706,7 @@ class _ProgressScreenState extends State<ProgressScreen> {
                         title: Text(r['note']?.toString() ?? ''),
                         subtitle: Text(
                           '${r['created_at']} • ${r['items_count']} itens',
-                          style: const TextStyle(fontSize: 11, color: Colors.white54),
+                          style: TextStyle(fontSize: 11, color: cs.onSurfaceVariant),
                         ),
                       );
                     },
@@ -647,7 +723,6 @@ class _ProgressScreenState extends State<ProgressScreen> {
     final confirmed = await showDialog<bool>(
       context: context,
       builder: (dialogContext) => AlertDialog(
-        backgroundColor: _panel,
         title: const Text('Zerar progresso?'),
         content: const Text('Todas as descobertas voltarão para o estado Pendente. Seus favoritos serão mantidos.'),
         actions: [
@@ -663,129 +738,148 @@ class _ProgressScreenState extends State<ProgressScreen> {
   }
 
   @override
-  Widget build(BuildContext context) => FutureBuilder<Map<String, int>>(
-    future: AppDatabase.instance.stats(),
-    builder: (context, snap) {
-      final s = snap.data ?? {'total': 0, 'visited': 0, 'found': 0, 'pending': 0, 'favorites': 0};
-      final total = s['total']!;
-      final done = s['visited']!;
-      final pct = total == 0 ? 0.0 : done / total;
-      return Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          const _Header(title: 'PROGRESSO', subtitle: 'SEU ARQUIVO DE EXPLORAÇÃO'),
-          Expanded(
-            child: ListView(
-              padding: const EdgeInsets.all(16),
-              children: [
-                Container(
-                  padding: const EdgeInsets.all(22),
-                  decoration: BoxDecoration(
-                    gradient: const LinearGradient(colors: [Color(0xFF31172E), Color(0xFF1C1A2A)]),
-                    borderRadius: BorderRadius.circular(22),
-                    border: Border.all(color: _pink.withValues(alpha: .3)),
-                  ),
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      const Text('LEONIDA EXPLORADA', style: TextStyle(color: Colors.white70, letterSpacing: 1.3, fontSize: 11)),
-                      const SizedBox(height: 12),
-                      Text('${(pct * 100).round()}%', style: const TextStyle(fontSize: 46, fontWeight: FontWeight.w900)),
-                      const SizedBox(height: 12),
-                      ClipRRect(
-                        borderRadius: BorderRadius.circular(20),
-                        child: LinearProgressIndicator(value: pct, minHeight: 9, backgroundColor: Colors.white12, color: _pink),
+  Widget build(BuildContext context) {
+    final cs = Theme.of(context).colorScheme;
+    return FutureBuilder<Map<String, int>>(
+      future: AppDatabase.instance.stats(),
+      builder: (context, snap) {
+        final s = snap.data ?? {'total': 0, 'visited': 0, 'found': 0, 'pending': 0, 'favorites': 0};
+        final total = s['total']!;
+        final done = s['visited']!;
+        final pct = total == 0 ? 0.0 : done / total;
+        return Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            const _Header(title: 'PROGRESSO', subtitle: 'SEU ARQUIVO DE EXPLORAÇÃO'),
+            Expanded(
+              child: ListView(
+                padding: const EdgeInsets.all(16),
+                children: [
+                  Container(
+                    padding: const EdgeInsets.all(24),
+                    decoration: BoxDecoration(
+                      gradient: LinearGradient(
+                        colors: [cs.primaryContainer, cs.secondaryContainer],
+                        begin: Alignment.topLeft,
+                        end: Alignment.bottomRight,
                       ),
-                      const SizedBox(height: 10),
-                      Text('$done de $total descobertas concluídas', style: const TextStyle(color: Colors.white70)),
+                      borderRadius: BorderRadius.circular(28),
+                    ),
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text('LEONIDA EXPLORADA', style: TextStyle(color: cs.onPrimaryContainer.withValues(alpha: .8), letterSpacing: 1.3, fontSize: 11, fontWeight: FontWeight.w700)),
+                        const SizedBox(height: 12),
+                        Text('${(pct * 100).round()}%', style: TextStyle(fontSize: 46, fontWeight: FontWeight.w900, color: cs.onPrimaryContainer)),
+                        const SizedBox(height: 12),
+                        ClipRRect(
+                          borderRadius: BorderRadius.circular(20),
+                          child: LinearProgressIndicator(
+                            value: pct,
+                            minHeight: 10,
+                            backgroundColor: cs.onPrimaryContainer.withValues(alpha: .16),
+                            color: cs.primary,
+                          ),
+                        ),
+                        const SizedBox(height: 10),
+                        Text('$done de $total descobertas concluídas', style: TextStyle(color: cs.onPrimaryContainer.withValues(alpha: .85))),
+                      ],
+                    ),
+                  ),
+                  const SizedBox(height: 14),
+                  Row(
+                    children: [
+                      Expanded(child: _StatCard(label: 'CADASTRADAS', value: '$total', icon: Icons.explore)),
+                      const SizedBox(width: 10),
+                      Expanded(child: _StatCard(label: 'FAVORITAS', value: '${s['favorites']}', icon: Icons.star)),
                     ],
                   ),
-                ),
-                const SizedBox(height: 14),
-                Row(
-                  children: [
-                    Expanded(child: _StatCard(label: 'CADASTRADAS', value: '$total', icon: Icons.explore)),
-                    const SizedBox(width: 10),
-                    Expanded(child: _StatCard(label: 'FAVORITAS', value: '${s['favorites']}', icon: Icons.star)),
-                  ],
-                ),
-                const SizedBox(height: 14),
-                Row(
-                  children: [
-                    Expanded(child: _StatCard(label: 'ENCONTRADAS', value: '${s['found']}', icon: Icons.search)),
-                    const SizedBox(width: 10),
-                    Expanded(child: _StatCard(label: 'PENDENTES', value: '${s['pending']}', icon: Icons.flag_outlined)),
-                  ],
-                ),
-                const SizedBox(height: 18),
-                const Text('O progresso é salvo localmente no aparelho e funciona offline.', style: TextStyle(color: Colors.white54, height: 1.5)),
-                const SizedBox(height: 14),
-                Row(
-                  children: [
-                    Expanded(
-                      child: OutlinedButton.icon(
-                        onPressed: _showHistory,
-                        icon: const Icon(Icons.history),
-                        label: const Text('Histórico do catálogo'),
+                  const SizedBox(height: 14),
+                  Row(
+                    children: [
+                      Expanded(child: _StatCard(label: 'ENCONTRADAS', value: '${s['found']}', icon: Icons.search)),
+                      const SizedBox(width: 10),
+                      Expanded(child: _StatCard(label: 'PENDENTES', value: '${s['pending']}', icon: Icons.flag_outlined)),
+                    ],
+                  ),
+                  const SizedBox(height: 18),
+                  Text('O progresso é salvo localmente no aparelho e funciona offline.', style: TextStyle(color: cs.onSurfaceVariant, height: 1.5)),
+                  const SizedBox(height: 14),
+                  Row(
+                    children: [
+                      Expanded(
+                        child: OutlinedButton.icon(
+                          onPressed: _showHistory,
+                          icon: const Icon(Icons.history),
+                          label: const Text('Histórico'),
+                        ),
                       ),
-                    ),
-                    const SizedBox(width: 10),
-                    Expanded(
-                      child: OutlinedButton.icon(
-                        onPressed: _confirmResetProgress,
-                        icon: const Icon(Icons.restart_alt, color: _orange),
-                        label: const Text('Zerar progresso'),
+                      const SizedBox(width: 10),
+                      Expanded(
+                        child: OutlinedButton.icon(
+                          onPressed: _confirmResetProgress,
+                          icon: Icon(Icons.restart_alt, color: cs.tertiary),
+                          label: const Text('Zerar progresso'),
+                        ),
                       ),
-                    ),
-                  ],
-                ),
-                const SizedBox(height: 22),
-                const Text('PROGRESSO POR CATEGORIA', style: TextStyle(fontWeight: FontWeight.w800, letterSpacing: 1, color: _pink)),
-                const SizedBox(height: 8),
-                FutureBuilder<Map<String, Map<String, int>>>(
-                  future: AppDatabase.instance.categoryStats(),
-                  builder: (context, categorySnap) {
-                    final groups = categorySnap.data ?? {};
-                    return Column(
-                      children: groups.entries.map((entry) {
-                        final count = entry.value.values.fold<int>(0, (a, b) => a + b);
-                        final completed = entry.value['concluido'] ?? 0;
-                        final found = entry.value['encontrado'] ?? 0;
-                        final ratio = count == 0 ? 0.0 : completed / count;
-                        return Container(
-                          margin: const EdgeInsets.only(bottom: 10),
-                          padding: const EdgeInsets.all(13),
-                          decoration: BoxDecoration(color: _panel, borderRadius: BorderRadius.circular(13)),
-                          child: Column(
-                            crossAxisAlignment: CrossAxisAlignment.start,
-                            children: [
-                              Row(
-                                children: [
-                                  Expanded(child: Text(entry.key, style: const TextStyle(fontWeight: FontWeight.bold))),
-                                  Text('$completed/$count', style: const TextStyle(color: Colors.white70, fontSize: 12)),
-                                ],
-                              ),
-                              const SizedBox(height: 8),
-                              ClipRRect(
-                                borderRadius: BorderRadius.circular(12),
-                                child: LinearProgressIndicator(value: ratio, minHeight: 6, backgroundColor: Colors.white12, color: _pink),
-                              ),
-                              const SizedBox(height: 5),
-                              Text('$found encontradas • ${entry.value['pendente'] ?? 0} pendentes', style: const TextStyle(fontSize: 10, color: Colors.white54)),
-                            ],
-                          ),
-                        );
-                      }).toList(),
-                    );
-                  },
-                ),
-              ],
+                    ],
+                  ),
+                  const SizedBox(height: 22),
+                  Text('PROGRESSO POR CATEGORIA', style: TextStyle(fontWeight: FontWeight.w800, letterSpacing: 1, color: cs.primary)),
+                  const SizedBox(height: 8),
+                  FutureBuilder<Map<String, Map<String, int>>>(
+                    future: AppDatabase.instance.categoryStats(),
+                    builder: (context, categorySnap) {
+                      final groups = categorySnap.data ?? {};
+                      return Column(
+                        children: groups.entries.map((entry) {
+                          final count = entry.value.values.fold<int>(0, (a, b) => a + b);
+                          final completed = entry.value['concluido'] ?? 0;
+                          final found = entry.value['encontrado'] ?? 0;
+                          final ratio = count == 0 ? 0.0 : completed / count;
+                          return Container(
+                            margin: const EdgeInsets.only(bottom: 10),
+                            padding: const EdgeInsets.all(16),
+                            decoration: BoxDecoration(
+                              color: cs.surfaceContainer,
+                              borderRadius: BorderRadius.circular(22),
+                            ),
+                            child: Column(
+                              crossAxisAlignment: CrossAxisAlignment.start,
+                              children: [
+                                Row(
+                                  children: [
+                                    Expanded(child: Text(entry.key, style: const TextStyle(fontWeight: FontWeight.bold))),
+                                    Text('$completed/$count', style: TextStyle(color: cs.onSurfaceVariant, fontSize: 12)),
+                                  ],
+                                ),
+                                const SizedBox(height: 8),
+                                ClipRRect(
+                                  borderRadius: BorderRadius.circular(12),
+                                  child: LinearProgressIndicator(
+                                    value: ratio,
+                                    minHeight: 7,
+                                    backgroundColor: cs.surfaceContainerHighest,
+                                    color: cs.primary,
+                                  ),
+                                ),
+                                const SizedBox(height: 6),
+                                Text('$found encontradas • ${entry.value['pendente'] ?? 0} pendentes', style: TextStyle(fontSize: 11, color: cs.onSurfaceVariant)),
+                              ],
+                            ),
+                          );
+                        }).toList(),
+                      );
+                    },
+                  ),
+                ],
+              ),
             ),
-          ),
-        ],
-      );
-    },
-  );
+          ],
+        );
+      },
+    );
+  }
 }
 
 class DiscoveryTile extends StatelessWidget {
@@ -795,63 +889,67 @@ class DiscoveryTile extends StatelessWidget {
   const DiscoveryTile({super.key, required this.item, required this.onChanged, this.onEdit});
 
   @override
-  Widget build(BuildContext context) => Container(
-    margin: const EdgeInsets.only(bottom: 10),
-    decoration: BoxDecoration(
-      color: _panel,
-      borderRadius: BorderRadius.circular(16),
-      border: Border.all(color: Colors.white10),
-    ),
-    child: ListTile(
-      onTap: () => _showDetails(context),
-      title: Text(item.title, style: const TextStyle(fontWeight: FontWeight.bold)),
-      subtitle: Padding(
-        padding: const EdgeInsets.only(top: 5),
-        child: Text(
-          '${item.category} • ${_statusLabel(item.status)} • ${_progressLabel(item.progressState)}\n${item.description}',
-          maxLines: 3,
-          overflow: TextOverflow.ellipsis,
-          style: const TextStyle(color: Colors.white60, height: 1.35),
+  Widget build(BuildContext context) {
+    final cs = Theme.of(context).colorScheme;
+    return Container(
+      margin: const EdgeInsets.only(bottom: 10),
+      decoration: BoxDecoration(
+        color: cs.surfaceContainer,
+        borderRadius: BorderRadius.circular(24),
+        border: Border.all(color: cs.outlineVariant.withValues(alpha: .35)),
+      ),
+      child: ListTile(
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(24)),
+        onTap: () => _showDetails(context),
+        title: Text(item.title, style: const TextStyle(fontWeight: FontWeight.bold)),
+        subtitle: Padding(
+          padding: const EdgeInsets.only(top: 5),
+          child: Text(
+            '${item.category} • ${_statusLabel(item.status)} • ${_progressLabel(item.progressState)}\n${item.description}',
+            maxLines: 3,
+            overflow: TextOverflow.ellipsis,
+            style: TextStyle(color: cs.onSurfaceVariant, height: 1.35),
+          ),
+        ),
+        isThreeLine: true,
+        trailing: Column(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            IconButton(
+              visualDensity: VisualDensity.compact,
+              icon: Icon(item.favorite ? Icons.star : Icons.star_border, color: item.favorite ? cs.tertiary : cs.onSurfaceVariant),
+              onPressed: () async {
+                if (item.id != null) await AppDatabase.instance.setFavorite(item.id!, !item.favorite);
+                onChanged();
+              },
+            ),
+            IconButton(
+              tooltip: 'Alterar progresso',
+              visualDensity: VisualDensity.compact,
+              icon: Icon(_progressIcon(item.progressState), color: _progressColor(cs, item.progressState)),
+              onPressed: () async {
+                if (item.id != null) {
+                  final next = switch (item.progressState) {
+                    'pendente' => 'encontrado',
+                    'encontrado' => 'concluido',
+                    _ => 'pendente',
+                  };
+                  await AppDatabase.instance.setProgressState(item.id!, next);
+                }
+                onChanged();
+              },
+            ),
+          ],
         ),
       ),
-      isThreeLine: true,
-      trailing: Column(
-        mainAxisAlignment: MainAxisAlignment.center,
-        children: [
-          IconButton(
-            visualDensity: VisualDensity.compact,
-            icon: Icon(item.favorite ? Icons.star : Icons.star_border, color: item.favorite ? _orange : Colors.white54),
-            onPressed: () async {
-              if (item.id != null) await AppDatabase.instance.setFavorite(item.id!, !item.favorite);
-              onChanged();
-            },
-          ),
-          IconButton(
-            tooltip: 'Alterar progresso',
-            visualDensity: VisualDensity.compact,
-            icon: Icon(_progressIcon(item.progressState), color: _progressColor(item.progressState)),
-            onPressed: () async {
-              if (item.id != null) {
-                final next = switch (item.progressState) {
-                  'pendente' => 'encontrado',
-                  'encontrado' => 'concluido',
-                  _ => 'pendente',
-                };
-                await AppDatabase.instance.setProgressState(item.id!, next);
-              }
-              onChanged();
-            },
-          ),
-        ],
-      ),
-    ),
-  );
+    );
+  }
 
   void _showDetails(BuildContext context) {
+    final cs = Theme.of(context).colorScheme;
     showModalBottomSheet(
       context: context,
       isScrollControlled: true,
-      backgroundColor: _panel,
       builder: (sheetContext) => SafeArea(
         child: Padding(
           padding: const EdgeInsets.fromLTRB(20, 18, 20, 28),
@@ -879,7 +977,6 @@ class DiscoveryTile extends StatelessWidget {
                           final confirm = await showDialog<bool>(
                             context: sheetContext,
                             builder: (dCtx) => AlertDialog(
-                              backgroundColor: _panel,
                               title: const Text('Excluir descoberta?'),
                               content: Text('Remover "${item.title}" do banco local?'),
                               actions: [
@@ -894,7 +991,7 @@ class DiscoveryTile extends StatelessWidget {
                             onChanged();
                           }
                         },
-                        icon: const Icon(Icons.delete_outline, color: Colors.redAccent),
+                        icon: Icon(Icons.delete_outline, color: cs.error),
                       ),
                     IconButton(onPressed: () => Navigator.pop(sheetContext), icon: const Icon(Icons.close)),
                   ],
@@ -911,7 +1008,7 @@ class DiscoveryTile extends StatelessWidget {
                   Padding(
                     padding: const EdgeInsets.only(bottom: 12),
                     child: ClipRRect(
-                      borderRadius: BorderRadius.circular(14),
+                      borderRadius: BorderRadius.circular(20),
                       child: CachedNetworkImage(
                         imageUrl: item.imageUrl!,
                         width: double.infinity,
@@ -921,23 +1018,23 @@ class DiscoveryTile extends StatelessWidget {
                       ),
                     ),
                   ),
-                Text(item.description, style: const TextStyle(color: Colors.white70, height: 1.5)),
+                Text(item.description, style: TextStyle(color: cs.onSurfaceVariant, height: 1.5)),
                 if (item.instructions != null && item.instructions!.isNotEmpty) ...[
                   const SizedBox(height: 16),
-                  const Text('DETALHES / COMO ENCONTRAR', style: TextStyle(color: _orange, fontWeight: FontWeight.bold, fontSize: 11, letterSpacing: 1)),
+                  Text('DETALHES / COMO ENCONTRAR', style: TextStyle(color: cs.tertiary, fontWeight: FontWeight.bold, fontSize: 11, letterSpacing: 1)),
                   const SizedBox(height: 6),
-                  Text(item.instructions!, style: const TextStyle(color: Colors.white70, height: 1.5)),
+                  Text(item.instructions!, style: TextStyle(color: cs.onSurfaceVariant, height: 1.5)),
                 ],
                 if (item.latitude != null && item.longitude != null) ...[
                   const SizedBox(height: 12),
-                  Text('Coordenadas: ${item.latitude}, ${item.longitude}', style: const TextStyle(color: Colors.white60, fontSize: 12)),
+                  Text('Coordenadas: ${item.latitude}, ${item.longitude}', style: TextStyle(color: cs.onSurfaceVariant, fontSize: 12)),
                 ] else
-                  const Padding(
-                    padding: EdgeInsets.only(top: 12),
-                    child: Text('Coordenadas exatas ainda não cadastradas.', style: TextStyle(color: _orange, fontSize: 12)),
+                  Padding(
+                    padding: const EdgeInsets.only(top: 12),
+                    child: Text('Coordenadas exatas ainda não cadastradas.', style: TextStyle(color: cs.tertiary, fontSize: 12)),
                   ),
                 const SizedBox(height: 18),
-                const Text('MEU PROGRESSO', style: TextStyle(color: _pink, fontWeight: FontWeight.bold, fontSize: 11, letterSpacing: 1)),
+                Text('MEU PROGRESSO', style: TextStyle(color: cs.primary, fontWeight: FontWeight.bold, fontSize: 11, letterSpacing: 1)),
                 const SizedBox(height: 8),
                 Wrap(
                   spacing: 8,
@@ -950,14 +1047,14 @@ class DiscoveryTile extends StatelessWidget {
                 ),
                 if (item.source != null && item.source!.isNotEmpty) ...[
                   const SizedBox(height: 16),
-                  const Text('FONTE', style: TextStyle(color: _pink, fontWeight: FontWeight.bold, fontSize: 11, letterSpacing: 1)),
+                  Text('FONTE', style: TextStyle(color: cs.primary, fontWeight: FontWeight.bold, fontSize: 11, letterSpacing: 1)),
                   const SizedBox(height: 5),
-                  SelectableText(item.source!, style: const TextStyle(color: Colors.lightBlueAccent, fontSize: 12)),
+                  SelectableText(item.source!, style: TextStyle(color: cs.secondary, fontSize: 12)),
                 ],
                 if (item.updatedAt != null)
                   Padding(
                     padding: const EdgeInsets.only(top: 10),
-                    child: Text('Atualizado em ${item.updatedAt}', style: const TextStyle(color: Colors.white38, fontSize: 10)),
+                    child: Text('Atualizado em ${item.updatedAt}', style: TextStyle(color: cs.onSurfaceVariant.withValues(alpha: .6), fontSize: 10)),
                   ),
               ],
             ),
@@ -990,10 +1087,10 @@ IconData _progressIcon(String state) => switch (state) {
   _ => Icons.check_circle,
 };
 
-Color _progressColor(String state) => switch (state) {
-  'pendente' => Colors.white54,
-  'encontrado' => _orange,
-  _ => _pink,
+Color _progressColor(ColorScheme cs, String state) => switch (state) {
+  'pendente' => cs.onSurfaceVariant,
+  'encontrado' => cs.tertiary,
+  _ => cs.primary,
 };
 
 String _progressLabel(String state) => switch (state) {
@@ -1006,17 +1103,20 @@ class _Header extends StatelessWidget {
   final String title, subtitle;
   const _Header({required this.title, required this.subtitle});
   @override
-  Widget build(BuildContext context) => Padding(
-    padding: const EdgeInsets.fromLTRB(20, 18, 20, 14),
-    child: Column(
-      crossAxisAlignment: CrossAxisAlignment.start,
-      children: [
-        Text(title, style: const TextStyle(fontSize: 25, fontWeight: FontWeight.w900, letterSpacing: 2)),
-        const SizedBox(height: 4),
-        Text(subtitle, style: const TextStyle(fontSize: 10, color: _pink, letterSpacing: 2, fontWeight: FontWeight.bold)),
-      ],
-    ),
-  );
+  Widget build(BuildContext context) {
+    final cs = Theme.of(context).colorScheme;
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(20, 18, 20, 14),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Text(title, style: const TextStyle(fontSize: 25, fontWeight: FontWeight.w900, letterSpacing: 2)),
+          const SizedBox(height: 4),
+          Text(subtitle, style: TextStyle(fontSize: 10, color: cs.primary, letterSpacing: 2, fontWeight: FontWeight.bold)),
+        ],
+      ),
+    );
+  }
 }
 
 class _EmptyState extends StatelessWidget {
@@ -1026,25 +1126,28 @@ class _EmptyState extends StatelessWidget {
   final VoidCallback? onAction;
   const _EmptyState({required this.icon, required this.title, required this.message, this.actionLabel, this.onAction});
   @override
-  Widget build(BuildContext context) => Center(
-    child: Padding(
-      padding: const EdgeInsets.all(28),
-      child: Column(
-        mainAxisAlignment: MainAxisAlignment.center,
-        children: [
-          Icon(icon, size: 52, color: _pink),
-          const SizedBox(height: 16),
-          Text(title, style: const TextStyle(fontSize: 17, fontWeight: FontWeight.bold), textAlign: TextAlign.center),
-          const SizedBox(height: 8),
-          Text(message, style: const TextStyle(color: Colors.white60, height: 1.5), textAlign: TextAlign.center),
-          if (actionLabel != null && onAction != null) ...[
+  Widget build(BuildContext context) {
+    final cs = Theme.of(context).colorScheme;
+    return Center(
+      child: Padding(
+        padding: const EdgeInsets.all(28),
+        child: Column(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            Icon(icon, size: 52, color: cs.primary),
             const SizedBox(height: 16),
-            OutlinedButton(onPressed: onAction, child: Text(actionLabel!)),
+            Text(title, style: const TextStyle(fontSize: 17, fontWeight: FontWeight.bold), textAlign: TextAlign.center),
+            const SizedBox(height: 8),
+            Text(message, style: TextStyle(color: cs.onSurfaceVariant, height: 1.5), textAlign: TextAlign.center),
+            if (actionLabel != null && onAction != null) ...[
+              const SizedBox(height: 16),
+              OutlinedButton(onPressed: onAction, child: Text(actionLabel!)),
+            ],
           ],
-        ],
+        ),
       ),
-    ),
-  );
+    );
+  }
 }
 
 class _StatCard extends StatelessWidget {
@@ -1052,17 +1155,23 @@ class _StatCard extends StatelessWidget {
   final IconData icon;
   const _StatCard({required this.label, required this.value, required this.icon});
   @override
-  Widget build(BuildContext context) => Container(
-    padding: const EdgeInsets.all(16),
-    decoration: BoxDecoration(color: _panel, borderRadius: BorderRadius.circular(16)),
-    child: Column(
-      crossAxisAlignment: CrossAxisAlignment.start,
-      children: [
-        Icon(icon, color: _orange),
-        const SizedBox(height: 10),
-        Text(value, style: const TextStyle(fontSize: 25, fontWeight: FontWeight.w900)),
-        Text(label, style: const TextStyle(fontSize: 9, color: Colors.white54, letterSpacing: 1)),
-      ],
-    ),
-  );
+  Widget build(BuildContext context) {
+    final cs = Theme.of(context).colorScheme;
+    return Container(
+      padding: const EdgeInsets.all(18),
+      decoration: BoxDecoration(
+        color: cs.surfaceContainer,
+        borderRadius: BorderRadius.circular(24),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Icon(icon, color: cs.tertiary),
+          const SizedBox(height: 10),
+          Text(value, style: const TextStyle(fontSize: 25, fontWeight: FontWeight.w900)),
+          Text(label, style: TextStyle(fontSize: 10, color: cs.onSurfaceVariant, letterSpacing: 1)),
+        ],
+      ),
+    );
+  }
 }
