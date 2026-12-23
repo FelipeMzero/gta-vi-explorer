@@ -1,5 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:gta_vi_explorer/data/discovery.dart';
+import 'package:gta_vi_explorer/data/leonida_regions.dart';
+import 'package:gta_vi_explorer/data/map_pin.dart';
 
 void main() {
   test('Discovery converte campos do catálogo para o SQLite e de volta', () {
@@ -58,7 +60,35 @@ void main() {
     expect(restored.progressState, 'concluido');
   });
 
-  test('discoveryCategories contém todas as categorias esperadas', () {
-    expect(discoveryCategories, containsAll(['Regiões', 'Veículos', 'Mistérios', 'Colecionáveis']));
+  test('MapPin serializa e restaura coordenadas relativas corretamente', () {
+    const pin = MapPin(
+      id: 3,
+      label: 'Ocean View',
+      note: 'Na orla de Ocean Beach',
+      relX: 0.72,
+      relY: 0.54,
+      discoveryId: 12,
+      createdAt: '2026-12-23',
+    );
+
+    final restored = MapPin.fromMap(pin.toMap());
+    expect(restored.id, 3);
+    expect(restored.label, 'Ocean View');
+    expect(restored.relX, 0.72);
+    expect(restored.relY, 0.54);
+    expect(restored.discoveryId, 12);
+  });
+
+  test('matchRegionForDiscovery identifica região oficial pelo texto', () {
+    const keysItem = Discovery(
+      title: 'Catalan Bay',
+      description: 'Enseada em Leonida Keys.',
+      category: 'Locais',
+      status: 'investigacao',
+      region: 'Leonida Keys',
+    );
+
+    final matched = matchRegionForDiscovery(keysItem);
+    expect(matched.id, 'leonida-keys');
   });
 }

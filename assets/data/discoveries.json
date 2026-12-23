@@ -1506,5 +1506,85 @@
     "region": "Leonida",
     "source": "Rockstar Games — Media & Artwork oficial.",
     "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Vice Beach",
+    "description": "Faixa litorânea e calçadão turístico de Vice City, inspirada em Miami Beach / South Beach.",
+    "category": "Locais",
+    "status": "confirmado",
+    "region": "Vice City",
+    "instructions": "Explore o calçadão, hotéis art déco e áreas costeiras do distrito leste.",
+    "source": "Rockstar Games — materiais oficiais de GTA VI.",
+    "updated_at": "2026-12-23"
+  },
+  {
+    "title": "Vice City International Airport",
+    "description": "Principal aeroporto internacional de Vice City e porta de entrada aérea de Vice-Dale County.",
+    "category": "Locais",
+    "status": "confirmado",
+    "region": "Vice City",
+    "instructions": "Localizado próximo à zona portuária e rodovias principais da metrópole.",
+    "source": "Rockstar Games — trailers e sinalização oficial (VCIA).",
+    "updated_at": "2026-12-23"
+  },
+  {
+    "title": "Ocean View Hotel",
+    "description": "Hotel clássico em estilo art déco na orla de Ocean Beach, referência direta à história de Vice City.",
+    "category": "Locais",
+    "status": "confirmado",
+    "region": "Vice City",
+    "instructions": "Observe a fachada neon na avenida costeira de Ocean Beach.",
+    "source": "Rockstar Games — Trailer 1 de GTA VI.",
+    "updated_at": "2026-12-23"
+  },
+  {
+    "title": "Crosstown",
+    "description": "Via expressa e corredor urbano que corta Vice City conectando distritos centrais ao litoral.",
+    "category": "Locais",
+    "status": "confirmado",
+    "region": "Vice City",
+    "instructions": "Acompanhe as placas viárias da rodovia elevada em Vice City.",
+    "source": "Rockstar Games — sinalização visível nos materiais oficiais.",
+    "updated_at": "2026-12-23"
+  },
+  {
+    "title": "Catalan Bay",
+    "description": "Área costeira e enseada associada ao litoral sul/ilhas de Leonida nos levantamentos da comunidade.",
+    "category": "Locais",
+    "status": "investigacao",
+    "region": "Leonida Keys",
+    "instructions": "Posição exata e limites costeiros aguardam confirmação no mapa final do jogo.",
+    "source": "Levantamento comunitário de mapeamento de Leonida.",
+    "updated_at": "2026-12-23"
+  },
+  {
+    "title": "Catalan Key",
+    "description": "Ilha/cayo identificado em referências de mapeamento na cadeia sul de Leonida Keys.",
+    "category": "Locais",
+    "status": "investigacao",
+    "region": "Leonida Keys",
+    "instructions": "Acompanhe as pontes e ilhotas ao sul de Leonida Keys.",
+    "source": "Levantamento comunitário de mapeamento de Leonida.",
+    "updated_at": "2026-12-23"
+  },
+  {
+    "title": "Coral City",
+    "description": "Localidade costeira citada em análises de placas e documentos comunitários de Leonida.",
+    "category": "Locais",
+    "status": "investigacao",
+    "region": "Leonida Keys",
+    "instructions": "Verificar placas viárias e marinas na região sul.",
+    "source": "Análise comunitária de trailers e mapeamento de Leonida.",
+    "updated_at": "2026-12-23"
+  },
+  {
+    "title": "Sundown",
+    "description": "Área ou distrito identificado em referências viárias preliminares no interior de Leonida.",
+    "category": "Locais",
+    "status": "investigacao",
+    "region": "Ambrosia",
+    "instructions": "Conferir posição exata nas rodovias entre Ambrosia e Port Gellhorn.",
+    "source": "Análise comunitária de placas e mapeamento de Leonida.",
+    "updated_at": "2026-12-23"
   }
 ]

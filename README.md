@@ -1,13 +1,14 @@
-# GTA VI Explorer — versão 0.3.1
+# GTA VI Explorer — versão 0.4.0
 
 Guia Android em Flutter, em português brasileiro, com catálogo e progresso salvos localmente. Não depende de conta, servidor ou atualização automática.
 
 ## Recursos
 
 - Quatro áreas: Mapa, Descobertas, Favoritos e Progresso.
-- Visualizador do pôster oficial completo do mapa de Leonida, publicado pela Rockstar, com zoom, controles de aproximação/centralização e opção de tentar novamente. A imagem é carregada do endereço oficial e fica disponível offline depois do primeiro carregamento bem-sucedido e armazenamento em cache.
-- Catálogo local SQLite com 154 registros iniciais e possibilidade de cadastrar, editar e excluir descobertas manualmente.
-- Busca por nome, descrição, região e instruções; filtros por categoria, status editorial e estado de progresso.
+- Mapa interativo de Leonida com atalhos animados para as 6 macro-regiões oficiais, duplo toque para zoom, indicador de zoom, **pins pessoais** salvos localmente e botão **Ver no mapa** direto dos detalhes de cada descoberta.
+- Catálogo local SQLite com 162 registros iniciais (v4) e possibilidade de cadastrar, editar e excluir descobertas manualmente.
+- Busca por nome, descrição, região e instruções; filtros por categoria, região, status editorial e estado de progresso.
+- Backup e restauração local em JSON (favoritos, progresso e pins pessoais).
 - Classificação editorial: confirmado, em investigação ou teoria.
 - Progresso individual em três estados: Pendente, Encontrado e Concluído, com sincronização imediata entre abas.
 - Favoritos, estatísticas gerais, progresso por categoria, histórico do catálogo e opção para zerar o progresso.

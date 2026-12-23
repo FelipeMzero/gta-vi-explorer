@@ -14,8 +14,8 @@ android {
         applicationId "com.example.gta_vi_explorer"
         minSdk 23
         targetSdk flutter.targetSdkVersion
-        versionCode 4
-        versionName "0.3.1"
+        versionCode 5
+        versionName "0.4.0"
     }
     buildTypes {
         release {
