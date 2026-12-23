@@ -1,0 +1,1510 @@
+[
+  {
+    "title": "Vice City",
+    "description": "Principal metrópole de Leonida, com distritos urbanos, praias, porto e aeroporto.",
+    "category": "Regiões",
+    "status": "confirmado",
+    "region": "Vice-Dale County",
+    "instructions": "Explore os distritos e registre descobertas individuais. O marcador regional é apenas representativo.",
+    "source": "Rockstar Games — materiais oficiais de GTA VI (consulta em 19/12/2026).",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Leonida Keys",
+    "description": "Arquipélago ao sul de Leonida, com ilhas, marinas e áreas costeiras.",
+    "category": "Regiões",
+    "status": "confirmado",
+    "region": "Mariana County",
+    "instructions": "Use como região principal para organizar descobertas das ilhas e atividades aquáticas.",
+    "source": "Rockstar Games — materiais oficiais de GTA VI (consulta em 19/12/2026).",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Grassrivers",
+    "description": "Grande região de áreas alagadas e rios, conhecida pela fauna dos pântanos.",
+    "category": "Regiões",
+    "status": "confirmado",
+    "region": "Mariana County",
+    "instructions": "Registre separadamente pontos de interesse, fauna e atividades encontrados na região.",
+    "source": "Rockstar Games — materiais oficiais de GTA VI (consulta em 19/12/2026).",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Port Gellhorn",
+    "description": "Cidade costeira de turismo decadente, com motéis e centros comerciais.",
+    "category": "Regiões",
+    "status": "confirmado",
+    "region": "Kelly County",
+    "instructions": "Use esta região para organizar locais urbanos, atividades e veículos encontrados.",
+    "source": "Rockstar Games — materiais oficiais de GTA VI (consulta em 19/12/2026).",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Ambrosia",
+    "description": "Área industrial de Leonida associada à refinaria Allied Crystal e à cultura biker local.",
+    "category": "Regiões",
+    "status": "confirmado",
+    "region": "Kelly / Leonard (posição do rótulo no mapa oficial)",
+    "instructions": "A divisão administrativa exata do entorno deve ser conferida no mapa do jogo.",
+    "source": "Rockstar Games — materiais oficiais de GTA VI (consulta em 19/12/2026).",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Mount Kalaga National Park",
+    "description": "Parque nacional ao norte, com trilhas, áreas naturais e relevo montanhoso.",
+    "category": "Regiões",
+    "status": "confirmado",
+    "region": "Lummox County",
+    "instructions": "Organize trilhas, mirantes, atividades ao ar livre e pontos escondidos nesta região.",
+    "source": "Rockstar Games — materiais oficiais de GTA VI (consulta em 19/12/2026).",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Lummox County",
+    "description": "Condado ao norte de Leonida, associado a Mount Kalaga e áreas rurais.",
+    "category": "Regiões",
+    "status": "confirmado",
+    "region": "Leonida",
+    "source": "Rockstar Games — materiais oficiais de GTA VI (consulta em 19/12/2026).",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Kelly County",
+    "description": "Condado do oeste, associado a Port Gellhorn e áreas rurais próximas.",
+    "category": "Regiões",
+    "status": "confirmado",
+    "region": "Leonida",
+    "source": "Rockstar Games — materiais oficiais de GTA VI (consulta em 19/12/2026).",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Leonard County",
+    "description": "Condado na área centro-norte/leste, em torno de Lake Leonida.",
+    "category": "Regiões",
+    "status": "confirmado",
+    "region": "Leonida",
+    "source": "Rockstar Games — materiais oficiais de GTA VI (consulta em 19/12/2026).",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Vice-Dale County",
+    "description": "Condado da costa leste, onde fica Vice City.",
+    "category": "Regiões",
+    "status": "confirmado",
+    "region": "Leonida",
+    "source": "Rockstar Games — materiais oficiais de GTA VI (consulta em 19/12/2026).",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Mariana County",
+    "description": "Condado ao sul, associado a Grassrivers e às Keys.",
+    "category": "Regiões",
+    "status": "confirmado",
+    "region": "Leonida",
+    "source": "Rockstar Games — materiais oficiais de GTA VI (consulta em 19/12/2026).",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Ocean Beach",
+    "description": "Distrito costeiro de Vice City identificado em materiais oficiais.",
+    "category": "Locais",
+    "status": "confirmado",
+    "region": "Vice City",
+    "source": "Rockstar Games — materiais oficiais de GTA VI (consulta em 19/12/2026).",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Little Cuba",
+    "description": "Distrito de Vice City identificado em materiais oficiais.",
+    "category": "Locais",
+    "status": "confirmado",
+    "region": "Vice City",
+    "source": "Rockstar Games — materiais oficiais de GTA VI (consulta em 19/12/2026).",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Washington Beach",
+    "description": "Área de Vice City identificada no mapa oficial de Leonida.",
+    "category": "Locais",
+    "status": "confirmado",
+    "region": "Vice City",
+    "source": "Rockstar Games — materiais oficiais de GTA VI (consulta em 19/12/2026).",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Stockyard",
+    "description": "Distrito identificado no mapa oficial de Leonida.",
+    "category": "Locais",
+    "status": "confirmado",
+    "region": "Vice City",
+    "source": "Rockstar Games — materiais oficiais de GTA VI (consulta em 19/12/2026).",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Downtown",
+    "description": "Distrito central de Vice City.",
+    "category": "Locais",
+    "status": "confirmado",
+    "region": "Vice City",
+    "source": "Rockstar Games — materiais oficiais de GTA VI (consulta em 19/12/2026).",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "La Perle",
+    "description": "Distrito indicado no mapa oficial de Leonida.",
+    "category": "Locais",
+    "status": "confirmado",
+    "region": "Vice City",
+    "source": "Rockstar Games — materiais oficiais de GTA VI (consulta em 19/12/2026).",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Rockridge",
+    "description": "Distrito identificado no mapa oficial de Leonida.",
+    "category": "Locais",
+    "status": "confirmado",
+    "region": "Vice City",
+    "source": "Rockstar Games — materiais oficiais de GTA VI (consulta em 19/12/2026).",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Tequesta",
+    "description": "Distrito identificado no mapa oficial de Leonida.",
+    "category": "Locais",
+    "status": "confirmado",
+    "region": "Vice City",
+    "source": "Rockstar Games — materiais oficiais de GTA VI (consulta em 19/12/2026).",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Port Vice City",
+    "description": "Área portuária indicada no mapa oficial e em materiais do jogo.",
+    "category": "Locais",
+    "status": "confirmado",
+    "region": "Vice City",
+    "source": "Rockstar Games — materiais oficiais de GTA VI (consulta em 19/12/2026).",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Starfish Island",
+    "description": "Ilha identificada no mapa oficial de Leonida.",
+    "category": "Locais",
+    "status": "confirmado",
+    "region": "Vice City",
+    "source": "Rockstar Games — materiais oficiais de GTA VI (consulta em 19/12/2026).",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Lake Leonida",
+    "description": "Grande lago de Leonida, com locais e ilhas ao redor.",
+    "category": "Locais",
+    "status": "confirmado",
+    "region": "Leonard County",
+    "source": "Rockstar Games — materiais oficiais de GTA VI (consulta em 19/12/2026).",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Waning Sands",
+    "description": "Área identificada no mapa oficial de Leonida.",
+    "category": "Locais",
+    "status": "confirmado",
+    "region": "Leonard County",
+    "source": "Rockstar Games — materiais oficiais de GTA VI (consulta em 19/12/2026).",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Pelican Valley",
+    "description": "Área identificada no mapa oficial de Leonida.",
+    "category": "Locais",
+    "status": "confirmado",
+    "region": "Mariana County",
+    "source": "Rockstar Games — materiais oficiais de GTA VI (consulta em 19/12/2026).",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Watson Bay",
+    "description": "Baía e localidade associada à região de Grassrivers.",
+    "category": "Locais",
+    "status": "confirmado",
+    "region": "Mariana County",
+    "source": "Rockstar Games — materiais oficiais de GTA VI (consulta em 19/12/2026).",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Key Lento",
+    "description": "Área insular identificada no mapa oficial de Leonida.",
+    "category": "Locais",
+    "status": "confirmado",
+    "region": "Mariana County",
+    "source": "Rockstar Games — materiais oficiais de GTA VI (consulta em 19/12/2026).",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Gambit Bay",
+    "description": "Baía identificada no mapa oficial de Leonida.",
+    "category": "Locais",
+    "status": "confirmado",
+    "region": "Mariana County",
+    "source": "Rockstar Games — materiais oficiais de GTA VI (consulta em 19/12/2026).",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Allied Crystal Refinery",
+    "description": "Complexo industrial associado à região de Ambrosia.",
+    "category": "Locais",
+    "status": "confirmado",
+    "region": "Ambrosia",
+    "source": "Rockstar Games — materiais oficiais de GTA VI (consulta em 19/12/2026).",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Leonida State Prison",
+    "description": "Penitenciária identificada no mapa de Leonida.",
+    "category": "Locais",
+    "status": "confirmado",
+    "region": "Kelly County",
+    "source": "Rockstar Games — materiais oficiais de GTA VI (consulta em 19/12/2026).",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Dawson Dam",
+    "description": "Barragem identificada no mapa oficial de Leonida.",
+    "category": "Locais",
+    "status": "confirmado",
+    "region": "Lummox County",
+    "source": "Rockstar Games — materiais oficiais de GTA VI (consulta em 19/12/2026).",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "MacAlister Gold Mine",
+    "description": "Mina de ouro identificada no mapa oficial de Leonida.",
+    "category": "Locais",
+    "status": "confirmado",
+    "region": "Lummox County",
+    "source": "Rockstar Games — materiais oficiais de GTA VI (consulta em 19/12/2026).",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Thrillbilly Mud Club",
+    "description": "Ponto de interesse identificado no mapa oficial, próximo à região de Ambrosia.",
+    "category": "Atividades",
+    "status": "confirmado",
+    "region": "Ambrosia",
+    "source": "Rockstar Games — materiais oficiais de GTA VI (consulta em 19/12/2026).",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Ambrosia Raceway Park",
+    "description": "Pista/área de corrida identificada no mapa oficial.",
+    "category": "Atividades",
+    "status": "confirmado",
+    "region": "Ambrosia",
+    "source": "Rockstar Games — materiais oficiais de GTA VI (consulta em 19/12/2026).",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Tisha-Wocka Flea Market",
+    "description": "Mercado de pulgas identificado em Vice City.",
+    "category": "Locais",
+    "status": "confirmado",
+    "region": "Vice City",
+    "source": "Rockstar Games — materiais oficiais de GTA VI (consulta em 19/12/2026).",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Brian’s Boat Works & Marina",
+    "description": "Marina mostrada em material oficial de GTA VI.",
+    "category": "Locais",
+    "status": "confirmado",
+    "region": "Leonida Keys",
+    "source": "Rockstar Games — materiais oficiais de GTA VI (consulta em 19/12/2026).",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "’95 Grotti Cheetah",
+    "description": "Veículo identificado nominalmente em materiais oficiais de GTA VI.",
+    "category": "Veículos",
+    "status": "confirmado",
+    "region": "Leonida",
+    "instructions": "Modelo confirmado; ponto de obtenção e coordenadas ainda não cadastrados.",
+    "source": "Rockstar Games — materiais oficiais de GTA VI (consulta em 19/12/2026).",
+    "updated_at": "2026-12-19",
+    "image_url": "https://www.rockstargames.com/VI/_next/static/media/ULTIMATE_EDITION_GROTTI_CHEETAH_01.0a.wy3s_ogjey.jpg?akim=1&imdensity=1&imwidth=3840"
+  },
+  {
+    "title": "’67 Vapid Dominator Buggy",
+    "description": "Veículo identificado nominalmente em materiais oficiais de GTA VI.",
+    "category": "Veículos",
+    "status": "confirmado",
+    "region": "Leonida",
+    "instructions": "Modelo confirmado; ponto de obtenção e coordenadas ainda não cadastrados.",
+    "source": "Rockstar Games — materiais oficiais de GTA VI (consulta em 19/12/2026).",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "’55 Vapid Stanier",
+    "description": "Veículo identificado nominalmente em materiais oficiais de GTA VI.",
+    "category": "Veículos",
+    "status": "confirmado",
+    "region": "Leonida",
+    "instructions": "Modelo confirmado; ponto de obtenção e coordenadas ainda não cadastrados.",
+    "source": "Rockstar Games — materiais oficiais de GTA VI (consulta em 19/12/2026).",
+    "updated_at": "2026-12-19",
+    "image_url": "https://www.rockstargames.com/VI/_next/static/media/VINTAGE_VICE_CITY_PACK_VAPID_STANIER_01.004m_8d1~qngy.jpg?akim=1&imdensity=1&imwidth=3840"
+  },
+  {
+    "title": "Dinka Enduro",
+    "description": "Motocicleta identificada nominalmente em materiais oficiais de GTA VI.",
+    "category": "Veículos",
+    "status": "confirmado",
+    "region": "Leonida",
+    "instructions": "Modelo confirmado; ponto de obtenção e coordenadas ainda não cadastrados.",
+    "source": "Rockstar Games — materiais oficiais de GTA VI (consulta em 19/12/2026).",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Crest Kayak",
+    "description": "Embarcação identificada nominalmente em materiais oficiais de GTA VI.",
+    "category": "Embarcações",
+    "status": "confirmado",
+    "region": "Leonida",
+    "instructions": "Modelo confirmado; ponto de obtenção e coordenadas ainda não cadastrados.",
+    "source": "Rockstar Games — materiais oficiais de GTA VI (consulta em 19/12/2026).",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Shitzu Squalo",
+    "description": "Embarcação identificada nominalmente em materiais oficiais de GTA VI.",
+    "category": "Embarcações",
+    "status": "confirmado",
+    "region": "Leonida",
+    "instructions": "Modelo confirmado; ponto de obtenção e coordenadas ainda não cadastrados.",
+    "source": "Rockstar Games — materiais oficiais de GTA VI (consulta em 19/12/2026).",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Vapid Ganado de Jason",
+    "description": "Picape associada ao personagem Jason e identificada em materiais oficiais.",
+    "category": "Veículos",
+    "status": "confirmado",
+    "region": "Leonida Keys",
+    "instructions": "Veículo associado ao personagem; não confundir com variantes personalizadas ainda não verificadas.",
+    "source": "Rockstar Games — materiais oficiais de GTA VI (consulta em 19/12/2026).",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Hovercraft Crash",
+    "description": "Curiosidade/descoberta comunitária registrada na lista WAiNK Curiosities.",
+    "category": "Mistérios",
+    "status": "investigacao",
+    "region": "Sandbars",
+    "instructions": "Descoberta listada por guia comunitário. Confira visualmente no jogo e registre a coordenada exata antes de marcar como concluída.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Wreck of the Meerwunder",
+    "description": "Curiosidade/descoberta comunitária registrada na lista WAiNK Curiosities.",
+    "category": "Mistérios",
+    "status": "investigacao",
+    "region": "Featherstone Islands",
+    "instructions": "Descoberta listada por guia comunitário. Confira visualmente no jogo e registre a coordenada exata antes de marcar como concluída.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Anti Sugar Residence",
+    "description": "Curiosidade/descoberta comunitária registrada na lista WAiNK Curiosities.",
+    "category": "Mistérios",
+    "status": "investigacao",
+    "region": "Ambrosia",
+    "instructions": "Descoberta listada por guia comunitário. Confira visualmente no jogo e registre a coordenada exata antes de marcar como concluída.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Derelict Spy Vessel",
+    "description": "Curiosidade/descoberta comunitária registrada na lista WAiNK Curiosities.",
+    "category": "Mistérios",
+    "status": "investigacao",
+    "region": "Permit Keys",
+    "instructions": "Descoberta listada por guia comunitário. Confira visualmente no jogo e registre a coordenada exata antes de marcar como concluída.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Camp Moonflower",
+    "description": "Curiosidade/descoberta comunitária registrada na lista WAiNK Curiosities.",
+    "category": "Mistérios",
+    "status": "investigacao",
+    "region": "Emerald River",
+    "instructions": "Descoberta listada por guia comunitário. Confira visualmente no jogo e registre a coordenada exata antes de marcar como concluída.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Dead Sharks",
+    "description": "Curiosidade/descoberta comunitária registrada na lista WAiNK Curiosities.",
+    "category": "Mistérios",
+    "status": "investigacao",
+    "region": "Wetman Bay",
+    "instructions": "Descoberta listada por guia comunitário. Confira visualmente no jogo e registre a coordenada exata antes de marcar como concluída.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Fossilized Prints",
+    "description": "Curiosidade/descoberta comunitária registrada na lista WAiNK Curiosities.",
+    "category": "Mistérios",
+    "status": "investigacao",
+    "region": "Moreau",
+    "instructions": "Descoberta listada por guia comunitário. Confira visualmente no jogo e registre a coordenada exata antes de marcar como concluída.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Beach Party Site",
+    "description": "Curiosidade/descoberta comunitária registrada na lista WAiNK Curiosities.",
+    "category": "Mistérios",
+    "status": "investigacao",
+    "region": "Permit Keys",
+    "instructions": "Descoberta listada por guia comunitário. Confira visualmente no jogo e registre a coordenada exata antes de marcar como concluída.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Fairy Lane",
+    "description": "Curiosidade/descoberta comunitária registrada na lista WAiNK Curiosities.",
+    "category": "Mistérios",
+    "status": "investigacao",
+    "region": "Lummox County",
+    "instructions": "Descoberta listada por guia comunitário. Confira visualmente no jogo e registre a coordenada exata antes de marcar como concluída.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Mermaid Display",
+    "description": "Curiosidade/descoberta comunitária registrada na lista WAiNK Curiosities.",
+    "category": "Mistérios",
+    "status": "investigacao",
+    "region": "Catalan Key",
+    "instructions": "Descoberta listada por guia comunitário. Confira visualmente no jogo e registre a coordenada exata antes de marcar como concluída.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Imperial Spanish Ruins",
+    "description": "Curiosidade/descoberta comunitária registrada na lista WAiNK Curiosities.",
+    "category": "Mistérios",
+    "status": "investigacao",
+    "region": "Moreau",
+    "instructions": "Descoberta listada por guia comunitário. Confira visualmente no jogo e registre a coordenada exata antes de marcar como concluída.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Halloween House",
+    "description": "Casa temática sazonal.",
+    "category": "Mistérios",
+    "status": "investigacao",
+    "region": "Capri",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Dino Golf",
+    "description": "Local temático de minigolfe.",
+    "category": "Mistérios",
+    "status": "investigacao",
+    "region": "Frogswater",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Noflusher Homestead",
+    "description": "Curiosidade ambiental.",
+    "category": "Mistérios",
+    "status": "investigacao",
+    "region": "Wetman Bay",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Deserted Home",
+    "description": "Casa abandonada listada como curiosidade.",
+    "category": "Mistérios",
+    "status": "investigacao",
+    "region": "Emerald River",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Lovers Lookout",
+    "description": "Mirante listado como curiosidade.",
+    "category": "Mistérios",
+    "status": "investigacao",
+    "region": "Mount Kalaga National Park",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Pet Cemetery",
+    "description": "Cemitério de animais listado como curiosidade.",
+    "category": "Mistérios",
+    "status": "investigacao",
+    "region": "Grayson",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Desert Island Piano",
+    "description": "Piano em uma ilha remota.",
+    "category": "Mistérios",
+    "status": "investigacao",
+    "region": "Shoeless Keys",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Promotional Sand Vehicles",
+    "description": "Exposição de veículos na areia.",
+    "category": "Mistérios",
+    "status": "investigacao",
+    "region": "Ocean Beach",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Belville Topiary",
+    "description": "Escultura vegetal/topiaria.",
+    "category": "Mistérios",
+    "status": "investigacao",
+    "region": "Belville",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Abismo Key Carcass",
+    "description": "Destroços listados como curiosidade.",
+    "category": "Mistérios",
+    "status": "investigacao",
+    "region": "Abismo Key",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Wetman Bay Carcass",
+    "description": "Destroços listados como curiosidade.",
+    "category": "Mistérios",
+    "status": "investigacao",
+    "region": "Wetman Bay",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Goose Key Carcass",
+    "description": "Destroços listados como curiosidade.",
+    "category": "Mistérios",
+    "status": "investigacao",
+    "region": "Mile Zero Air Station",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "C0-B8 Engine",
+    "description": "Parte de destroços de aeronave.",
+    "category": "Mistérios",
+    "status": "investigacao",
+    "region": "MacAlister Gold Mine",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "C0-B8 Debris",
+    "description": "Parte de destroços de aeronave.",
+    "category": "Mistérios",
+    "status": "investigacao",
+    "region": "Featherstone Islands",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "C0-B8 Fairing",
+    "description": "Parte de destroços de aeronave.",
+    "category": "Mistérios",
+    "status": "investigacao",
+    "region": "Featherstone Islands",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Big Entrance",
+    "description": "Formação/entrada incomum listada como curiosidade.",
+    "category": "Mistérios",
+    "status": "investigacao",
+    "region": "Dalton Island",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Fingerpost",
+    "description": "Marco de sinalização incomum.",
+    "category": "Mistérios",
+    "status": "investigacao",
+    "region": "Permit Keys",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Spaceship House",
+    "description": "Casa com tema espacial.",
+    "category": "Mistérios",
+    "status": "investigacao",
+    "region": "Ambrosia",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Vibrant Pond",
+    "description": "Lagoa de coloração incomum.",
+    "category": "Mistérios",
+    "status": "investigacao",
+    "region": "Cottonmouth Lake",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Unidentified Animal Pen (UAP)",
+    "description": "Recinto de animais identificado como curiosidade.",
+    "category": "Mistérios",
+    "status": "investigacao",
+    "region": "Watson Bay",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Selkie Hole",
+    "description": "Formação natural listada como curiosidade.",
+    "category": "Mistérios",
+    "status": "investigacao",
+    "region": "Emerald Springs",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Plunge Masters Deep Sea Chalet",
+    "description": "Construção costeira listada como curiosidade.",
+    "category": "Mistérios",
+    "status": "investigacao",
+    "region": "Key Lento",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Old Goliath",
+    "description": "Ponto de referência WAiNK: Old Goliath.",
+    "category": "Colecionáveis",
+    "status": "investigacao",
+    "region": "Ambrosia • Kelly County",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Vice City Sign",
+    "description": "Ponto de referência WAiNK: Vice City Sign.",
+    "category": "Colecionáveis",
+    "status": "investigacao",
+    "region": "Three Toe Lake • Vice-Dale County",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Bonanza Giant",
+    "description": "Ponto de referência WAiNK: Bonanza Giant.",
+    "category": "Colecionáveis",
+    "status": "investigacao",
+    "region": "Bonanza • Lummox County",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Bobcat Key Experimental Home",
+    "description": "Ponto de referência WAiNK: Bobcat Key Experimental Home.",
+    "category": "Colecionáveis",
+    "status": "investigacao",
+    "region": "Bobcat Key • Mariana County",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Lawton Co. Paper Mill",
+    "description": "Ponto de referência WAiNK: Lawton Co. Paper Mill.",
+    "category": "Colecionáveis",
+    "status": "investigacao",
+    "region": "Moreau • Lummox County",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Farmer Scrumpy’s Apple Orchard",
+    "description": "Ponto de referência WAiNK: Farmer Scrumpy’s Apple Orchard.",
+    "category": "Colecionáveis",
+    "status": "investigacao",
+    "region": "Manifest Canyon • Kelly County",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "IAA’s Friends of Freedom",
+    "description": "Ponto de referência WAiNK: IAA’s Friends of Freedom.",
+    "category": "Colecionáveis",
+    "status": "investigacao",
+    "region": "Downtown Vice City • Vice-Dale County",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Unidentified Building",
+    "description": "Ponto de referência WAiNK: Unidentified Building.",
+    "category": "Colecionáveis",
+    "status": "investigacao",
+    "region": "Little Hardin Island • Leonard County",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Thicc Herbie",
+    "description": "Ponto de referência WAiNK: Thicc Herbie.",
+    "category": "Colecionáveis",
+    "status": "investigacao",
+    "region": "Abismo Key • Mariana County",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Riquezas Keys Radome",
+    "description": "Ponto de referência WAiNK: Riquezas Keys Radome.",
+    "category": "Colecionáveis",
+    "status": "investigacao",
+    "region": "Riquezas Keys • Mariana County",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Gellhorn Fun Fair",
+    "description": "Ponto de referência WAiNK: Gellhorn Fun Fair.",
+    "category": "Colecionáveis",
+    "status": "investigacao",
+    "region": "Port Gellhorn • Kelly County",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Downtown Periscope",
+    "description": "Ponto de referência WAiNK: Downtown Periscope.",
+    "category": "Colecionáveis",
+    "status": "investigacao",
+    "region": "Downtown Vice City • Vice-Dale County",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "St. Lucia Lighthouse",
+    "description": "Ponto de referência WAiNK: St. Lucia Lighthouse.",
+    "category": "Colecionáveis",
+    "status": "investigacao",
+    "region": "Little Hardin Island • Leonard County",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Sky Ride",
+    "description": "Ponto de referência WAiNK: Sky Ride.",
+    "category": "Colecionáveis",
+    "status": "investigacao",
+    "region": "Emerald Springs • Kelly County",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Pelican Valley Observation Tower",
+    "description": "Ponto de referência WAiNK: Pelican Valley Observation Tower.",
+    "category": "Colecionáveis",
+    "status": "investigacao",
+    "region": "Grassrivers • Mariana County",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Outlaw’s Cabin",
+    "description": "Ponto de referência WAiNK: Outlaw’s Cabin.",
+    "category": "Colecionáveis",
+    "status": "investigacao",
+    "region": "Moreau • Lummox County",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Belpoint Lighthouse",
+    "description": "Ponto de referência WAiNK: Belpoint Lighthouse.",
+    "category": "Colecionáveis",
+    "status": "investigacao",
+    "region": "Belpoint • Mariana County",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Kalaga Lookout",
+    "description": "Ponto de referência WAiNK: Kalaga Lookout.",
+    "category": "Colecionáveis",
+    "status": "investigacao",
+    "region": "Mount Kalaga National Park • Lummox County",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Grayson Cairns",
+    "description": "Ponto de referência WAiNK: Grayson Cairns.",
+    "category": "Colecionáveis",
+    "status": "investigacao",
+    "region": "Mount Kalaga National Park • Lummox County",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Hoffman Observatory",
+    "description": "Ponto de referência WAiNK: Hoffman Observatory.",
+    "category": "Colecionáveis",
+    "status": "investigacao",
+    "region": "North Kelly County • Lummox County",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Dock Ring",
+    "description": "Ponto de referência WAiNK: Dock Ring.",
+    "category": "Colecionáveis",
+    "status": "investigacao",
+    "region": "Downtown Vice City • Vice-Dale County",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Grayson Assembly",
+    "description": "Ponto de referência WAiNK: Grayson Assembly.",
+    "category": "Colecionáveis",
+    "status": "investigacao",
+    "region": "Grayson • Lummox County",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Wild Hog Point Radar Base",
+    "description": "Ponto de referência WAiNK: Wild Hog Point Radar Base.",
+    "category": "Colecionáveis",
+    "status": "investigacao",
+    "region": "Wild Hog Point • Kelly County",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Howe Dairy Farm’s Big Udder",
+    "description": "Ponto de referência WAiNK: Howe Dairy Farm’s Big Udder.",
+    "category": "Colecionáveis",
+    "status": "investigacao",
+    "region": "Emerald Springs • Kelly County",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Badger R&D Tower",
+    "description": "Ponto de referência WAiNK: Badger R&D Tower.",
+    "category": "Colecionáveis",
+    "status": "investigacao",
+    "region": "Key Lento • Mariana County",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Aqua Stadium",
+    "description": "Ponto de referência WAiNK: Aqua Stadium.",
+    "category": "Colecionáveis",
+    "status": "investigacao",
+    "region": "Gloriana Key • Vice-Dale County",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Tucker’s Citrus Farms Water Tower",
+    "description": "Ponto de referência WAiNK: Tucker’s Citrus Farms Water Tower.",
+    "category": "Colecionáveis",
+    "status": "investigacao",
+    "region": "Emerald Springs • Kelly County",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Sahara Arena",
+    "description": "Ponto de referência WAiNK: Sahara Arena.",
+    "category": "Colecionáveis",
+    "status": "investigacao",
+    "region": "Downtown Vice City • Vice-Dale County",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Fleeca Field",
+    "description": "Ponto de referência WAiNK: Fleeca Field.",
+    "category": "Colecionáveis",
+    "status": "investigacao",
+    "region": "Rockridge • Vice-Dale County",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Tallaloko Amphitheater",
+    "description": "Ponto de referência WAiNK: Tallaloko Amphitheater.",
+    "category": "Colecionáveis",
+    "status": "investigacao",
+    "region": "Lake Tallaloko • Lummox County",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Courtland Park Stadium",
+    "description": "Ponto de referência WAiNK: Courtland Park Stadium.",
+    "category": "Colecionáveis",
+    "status": "investigacao",
+    "region": "Catalan Key • Vice-Dale County",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Leonida Snow",
+    "description": "Escultura WAiNK: Leonida Snow.",
+    "category": "Colecionáveis",
+    "status": "investigacao",
+    "region": "Downtown Vice City • Vice-Dale County",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Gimme All Your Oil",
+    "description": "Escultura WAiNK: Gimme All Your Oil.",
+    "category": "Colecionáveis",
+    "status": "investigacao",
+    "region": "Decor District • Vice-Dale County",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Flam Gummies",
+    "description": "Escultura WAiNK: Flam Gummies.",
+    "category": "Colecionáveis",
+    "status": "investigacao",
+    "region": "Panos Plaza • Vice-Dale County",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Grassrivers Visitor Center Statue",
+    "description": "Escultura WAiNK: Grassrivers Visitor Center Statue.",
+    "category": "Colecionáveis",
+    "status": "investigacao",
+    "region": "Shoeless Keys • Mariana County",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Junkyard T-Rex",
+    "description": "Escultura WAiNK: Junkyard T-Rex.",
+    "category": "Colecionáveis",
+    "status": "investigacao",
+    "region": "Tallaloko • Lummox County",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Fatal Incursion Plaque",
+    "description": "Escultura WAiNK: Fatal Incursion Plaque.",
+    "category": "Colecionáveis",
+    "status": "investigacao",
+    "region": "Key Lento • Mariana County",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Triangler Sculpture",
+    "description": "Escultura WAiNK: Triangler Sculpture.",
+    "category": "Colecionáveis",
+    "status": "investigacao",
+    "region": "Corsair Key • Mariana County",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Chariot to Valhalla",
+    "description": "Escultura WAiNK: Chariot to Valhalla.",
+    "category": "Colecionáveis",
+    "status": "investigacao",
+    "region": "Southwest Lummox County • Lummox County",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Monument of Leonida",
+    "description": "Escultura WAiNK: Monument of Leonida.",
+    "category": "Colecionáveis",
+    "status": "investigacao",
+    "region": "Port Gellhorn • Kelly County",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Mother Rushwood",
+    "description": "Escultura WAiNK: Mother Rushwood.",
+    "category": "Colecionáveis",
+    "status": "investigacao",
+    "region": "Millport • Lummox County",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Large Lure",
+    "description": "Escultura WAiNK: Large Lure.",
+    "category": "Colecionáveis",
+    "status": "investigacao",
+    "region": "Ocean Beach • Vice-Dale County",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Catalan Blvd Garden",
+    "description": "Escultura WAiNK: Catalan Blvd Garden.",
+    "category": "Colecionáveis",
+    "status": "investigacao",
+    "region": "Bayside • Vice-Dale County",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Colossus",
+    "description": "Escultura WAiNK: Colossus.",
+    "category": "Colecionáveis",
+    "status": "investigacao",
+    "region": "Peacock Bay • Vice-Dale County",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Blanco Memorial",
+    "description": "Escultura WAiNK: Blanco Memorial.",
+    "category": "Colecionáveis",
+    "status": "investigacao",
+    "region": "Salton Memorial Island • Vice-Dale County",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Buckskin Swamp Totem",
+    "description": "Escultura WAiNK: Buckskin Swamp Totem.",
+    "category": "Colecionáveis",
+    "status": "investigacao",
+    "region": "Buckskin Swamp • Kelly County",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Pixel Fountain",
+    "description": "Escultura WAiNK: Pixel Fountain.",
+    "category": "Colecionáveis",
+    "status": "investigacao",
+    "region": "Tequesta • Vice-Dale County",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Thrillbilly Mascot",
+    "description": "Escultura WAiNK: Thrillbilly Mascot.",
+    "category": "Colecionáveis",
+    "status": "investigacao",
+    "region": "Frogswater • Kelly County",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "The Grand Turkey of Capri",
+    "description": "Escultura WAiNK: The Grand Turkey of Capri.",
+    "category": "Colecionáveis",
+    "status": "investigacao",
+    "region": "Capri • Mariana County",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Neptune Rises",
+    "description": "Escultura WAiNK: Neptune Rises.",
+    "category": "Colecionáveis",
+    "status": "investigacao",
+    "region": "Washington Beach • Vice-Dale County",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Vice Museum of Art Sculpture",
+    "description": "Escultura WAiNK: Vice Museum of Art Sculpture.",
+    "category": "Colecionáveis",
+    "status": "investigacao",
+    "region": "Washington Beach • Vice-Dale County",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "The Wonder Whale",
+    "description": "Escultura WAiNK: The Wonder Whale.",
+    "category": "Colecionáveis",
+    "status": "investigacao",
+    "region": "Key Lento • Mariana County",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Princes Robot Bubblegum Statue",
+    "description": "Escultura WAiNK: Princes Robot Bubblegum Statue.",
+    "category": "Colecionáveis",
+    "status": "investigacao",
+    "region": "Washington Beach • Vice-Dale County",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Monument of Leonidan Supremacy",
+    "description": "Escultura WAiNK: Monument of Leonidan Supremacy.",
+    "category": "Colecionáveis",
+    "status": "investigacao",
+    "region": "Manifest Canyon • Kelly County",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Vice-Dale Billboard",
+    "description": "Outdoor WAiNK da coleção de quatro placas regionais: Vice-Dale Billboard.",
+    "category": "Colecionáveis",
+    "status": "investigacao",
+    "region": "Balsero • Vice-Dale County",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Leonard County Billboard",
+    "description": "Outdoor WAiNK da coleção de quatro placas regionais: Leonard County Billboard.",
+    "category": "Colecionáveis",
+    "status": "investigacao",
+    "region": "Waning Sands • Leonard County",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Lummox County Billboard",
+    "description": "Outdoor WAiNK da coleção de quatro placas regionais: Lummox County Billboard.",
+    "category": "Colecionáveis",
+    "status": "investigacao",
+    "region": "Mount Kalaga National Park • Lummox County",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Mariana County Billboard",
+    "description": "Outdoor WAiNK da coleção de quatro placas regionais: Mariana County Billboard.",
+    "category": "Colecionáveis",
+    "status": "investigacao",
+    "region": "Grassrivers • Mariana County",
+    "instructions": "Ponto de interesse comunitário. A localização textual está registrada; coordenada exata ainda não validada.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Jason Duval",
+    "description": "Um dos protagonistas de GTA VI.",
+    "category": "Personagens",
+    "status": "confirmado",
+    "region": "Leonida Keys",
+    "instructions": "Personagem identificado em materiais oficiais.",
+    "source": "Rockstar Games — materiais oficiais de personagens e regiões (consulta em 19/12/2026).",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Lucia Caminos",
+    "description": "Uma das protagonistas de GTA VI.",
+    "category": "Personagens",
+    "status": "confirmado",
+    "region": "Leonida",
+    "instructions": "Personagem identificado em materiais oficiais.",
+    "source": "Rockstar Games — materiais oficiais de personagens e regiões (consulta em 19/12/2026).",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Brian Heder",
+    "description": "Personagem associado à marina e às atividades costeiras.",
+    "category": "Personagens",
+    "status": "confirmado",
+    "region": "Leonida Keys",
+    "instructions": "Personagem identificado em materiais oficiais.",
+    "source": "Rockstar Games — materiais oficiais de personagens e regiões (consulta em 19/12/2026).",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Pesca",
+    "description": "Atividade de lazer mostrada em materiais oficiais.",
+    "category": "Atividades",
+    "status": "confirmado",
+    "region": "Leonida Keys",
+    "instructions": "Atividade identificada em materiais oficiais; detalhes de requisitos serão adicionados após validação.",
+    "source": "Rockstar Games — materiais oficiais de personagens e regiões (consulta em 19/12/2026).",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Exploração do parque nacional",
+    "description": "Atividade de exploração de áreas naturais em Mount Kalaga, conforme materiais oficiais.",
+    "category": "Atividades",
+    "status": "confirmado",
+    "region": "Mount Kalaga National Park",
+    "instructions": "Atividade identificada em materiais oficiais; detalhes de requisitos serão adicionados após validação.",
+    "source": "Rockstar Games — materiais oficiais de personagens e regiões (consulta em 19/12/2026).",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Exploração das áreas alagadas",
+    "description": "Atividade de exploração das áreas alagadas mostrada em materiais oficiais.",
+    "category": "Atividades",
+    "status": "confirmado",
+    "region": "Grassrivers",
+    "instructions": "Atividade identificada em materiais oficiais; detalhes de requisitos serão adicionados após validação.",
+    "source": "Rockstar Games — materiais oficiais de personagens e regiões (consulta em 19/12/2026).",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Exploração de marinas",
+    "description": "Atividade de exploração de áreas portuárias e costeiras.",
+    "category": "Atividades",
+    "status": "confirmado",
+    "region": "Leonida Keys",
+    "instructions": "Atividade identificada em materiais oficiais; detalhes de requisitos serão adicionados após validação.",
+    "source": "Rockstar Games — materiais oficiais de personagens e regiões (consulta em 19/12/2026).",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Aeronave anfíbia",
+    "description": "Aeronave sobre a água mostrada em materiais oficiais; modelo específico não cadastrado.",
+    "category": "Aeronaves",
+    "status": "investigacao",
+    "region": "Leonida Keys",
+    "instructions": "Tipo de aeronave observado; não atribuir um modelo específico sem confirmação.",
+    "source": "Rockstar Games — imagens e trailers oficiais de GTA VI (consulta em 19/12/2026).",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Avião agrícola",
+    "description": "Aeronave de pequeno porte mostrada em materiais oficiais; modelo específico não cadastrado.",
+    "category": "Aeronaves",
+    "status": "investigacao",
+    "region": "Leonida",
+    "instructions": "Tipo de aeronave observado; não atribuir um modelo específico sem confirmação.",
+    "source": "Rockstar Games — imagens e trailers oficiais de GTA VI (consulta em 19/12/2026).",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Helicóptero de imprensa",
+    "description": "Helicóptero mostrado em materiais oficiais; modelo específico não cadastrado.",
+    "category": "Aeronaves",
+    "status": "investigacao",
+    "region": "Vice City",
+    "instructions": "Tipo de aeronave observado; não atribuir um modelo específico sem confirmação.",
+    "source": "Rockstar Games — imagens e trailers oficiais de GTA VI (consulta em 19/12/2026).",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Loophole Architecture",
+    "description": "Mural da coleção 1010: Loophole Architecture.",
+    "category": "Colecionáveis",
+    "status": "investigacao",
+    "region": "Rockridge",
+    "instructions": "Coleção de murais registrada por guias comunitários. A coordenada exata e a disponibilidade por capítulo precisam ser conferidas no jogo.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Compliance Theater",
+    "description": "Mural da coleção 1010: Compliance Theater.",
+    "category": "Colecionáveis",
+    "status": "investigacao",
+    "region": "Downtown",
+    "instructions": "Coleção de murais registrada por guias comunitários. A coordenada exata e a disponibilidade por capítulo precisam ser conferidas no jogo.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Extraction Service",
+    "description": "Mural da coleção 1010: Extraction Service.",
+    "category": "Colecionáveis",
+    "status": "investigacao",
+    "region": "Downtown",
+    "instructions": "Coleção de murais registrada por guias comunitários. A coordenada exata e a disponibilidade por capítulo precisam ser conferidas no jogo.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Privatized Pains Socialized Gains",
+    "description": "Mural da coleção 1010: Privatized Pains Socialized Gains.",
+    "category": "Colecionáveis",
+    "status": "investigacao",
+    "region": "Ocean Beach",
+    "instructions": "Coleção de murais registrada por guias comunitários. A coordenada exata e a disponibilidade por capítulo precisam ser conferidas no jogo.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "You Signed the Terms & Conditions",
+    "description": "Mural da coleção 1010: You Signed the Terms & Conditions.",
+    "category": "Colecionáveis",
+    "status": "investigacao",
+    "region": "Downtown / Crosstown Mule City Line",
+    "instructions": "Coleção de murais registrada por guias comunitários. A coordenada exata e a disponibilidade por capítulo precisam ser conferidas no jogo.",
+    "source": "Fonte comunitária: referência WAiNK (colecionáveis e curiosidades), revisão de 19/12/2026; posição aproximada, sem coordenada validada.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Maritime Disputes",
+    "description": "Missão secundária associada à região de Key Lento e à personagem Kenton.",
+    "category": "Missões",
+    "status": "investigacao",
+    "region": "Key Lento • Leonida Keys",
+    "instructions": "Nome e associação regional registrados por guia comunitário. Requisitos, sequência e ponto de início ainda precisam de verificação independente.",
+    "source": "Guia comunitário de missões de GTA VI — referência textual, consultada em 19/12/2026.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Cal Hampton",
+    "description": "Personagem apresentado nos materiais oficiais de GTA VI.",
+    "category": "Personagens",
+    "status": "confirmado",
+    "region": "Leonida",
+    "source": "Rockstar Games — Media & Artwork oficial.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Boobie Ike",
+    "description": "Personagem apresentado nos materiais oficiais de GTA VI.",
+    "category": "Personagens",
+    "status": "confirmado",
+    "region": "Leonida",
+    "source": "Rockstar Games — Media & Artwork oficial.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Dre’Quan Priest",
+    "description": "Personagem apresentado nos materiais oficiais de GTA VI.",
+    "category": "Personagens",
+    "status": "confirmado",
+    "region": "Leonida",
+    "source": "Rockstar Games — Media & Artwork oficial.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Real Dimez",
+    "description": "Dupla musical apresentada nos materiais oficiais de GTA VI.",
+    "category": "Personagens",
+    "status": "confirmado",
+    "region": "Leonida",
+    "source": "Rockstar Games — Media & Artwork oficial.",
+    "updated_at": "2026-12-19"
+  },
+  {
+    "title": "Raul Bautista",
+    "description": "Personagem apresentado nos materiais oficiais de GTA VI.",
+    "category": "Personagens",
+    "status": "confirmado",
+    "region": "Leonida",
+    "source": "Rockstar Games — Media & Artwork oficial.",
+    "updated_at": "2026-12-19"
+  }
+]
