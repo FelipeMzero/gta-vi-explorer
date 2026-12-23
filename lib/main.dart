@@ -171,7 +171,7 @@ class _OfficialLeonidaMapScreenState extends State<OfficialLeonidaMapScreen> {
     final currentScale = _controller.value.getMaxScaleOnAxis();
     final nextScale = (currentScale * factor).clamp(0.5, 7.0);
     final appliedFactor = nextScale / currentScale;
-    final matrix = _controller.value.clone()..scale(appliedFactor);
+    final matrix = _controller.value.clone()..scaleByDouble(appliedFactor, appliedFactor, appliedFactor, 1.0);
     _controller.value = matrix;
   }
 
@@ -365,14 +365,14 @@ class _DiscoveriesScreenState extends State<DiscoveriesScreen> {
                 TextField(controller: description, maxLines: 3, decoration: const InputDecoration(labelText: 'Descrição')),
                 const SizedBox(height: 10),
                 DropdownButtonFormField<String>(
-                  value: category,
+                  initialValue: category,
                   decoration: const InputDecoration(labelText: 'Categoria'),
                   items: discoveryCategories.map((v) => DropdownMenuItem(value: v, child: Text(v))).toList(),
                   onChanged: (v) => refreshDialog(() => category = v ?? category),
                 ),
                 const SizedBox(height: 10),
                 DropdownButtonFormField<String>(
-                  value: status,
+                  initialValue: status,
                   decoration: const InputDecoration(labelText: 'Classificação'),
                   items: const [
                     DropdownMenuItem(value: 'confirmado', child: Text('Confirmado')),
