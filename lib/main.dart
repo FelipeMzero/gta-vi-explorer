@@ -1768,12 +1768,23 @@ class _Header extends StatelessWidget {
     final cs = Theme.of(context).colorScheme;
     return Padding(
       padding: const EdgeInsets.fromLTRB(20, 18, 20, 14),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
+      child: Row(
         children: [
-          Text(title, style: const TextStyle(fontSize: 25, fontWeight: FontWeight.w900, letterSpacing: 2)),
-          const SizedBox(height: 4),
-          Text(subtitle, style: TextStyle(fontSize: 10, color: cs.primary, letterSpacing: 2, fontWeight: FontWeight.bold)),
+          ClipRRect(
+            borderRadius: BorderRadius.circular(14),
+            child: Image.asset('assets/icon/leonida_logo.png', width: 42, height: 42, fit: BoxFit.cover),
+          ),
+          const SizedBox(width: 12),
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(title, style: const TextStyle(fontSize: 25, fontWeight: FontWeight.w900, letterSpacing: 2)),
+                const SizedBox(height: 2),
+                Text(subtitle, style: TextStyle(fontSize: 10, color: cs.primary, letterSpacing: 2, fontWeight: FontWeight.bold)),
+              ],
+            ),
+          ),
         ],
       ),
     );
